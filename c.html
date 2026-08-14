@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 1. Style the background color of body as grey */
+body {
+    background-color: grey;
+}
+
+/* 2. Style the background color of h1 header as yellow and color as red */
+h1 {
+    background-color: yellow;
+    color: red;
+}
+
+/* 3. Style the background color of all P's outside div as powderblue and color as black */
+body > p {
+    background-color: powderblue;
+    color: black;
+}
+
+/* 4. Style the background color of all P's inside div as orange and color as blue */
+div p {
+    background-color: orange;
+    color: blue;
+}
+
+/* 5. Style the background color of all P's directly inside div as cyan and color as brown */
+div > p {
+    background-color: cyan;
+    color: brown;
+}
+
+/* 6. Style the background color of all P's inside nested div as navy and color as pink */
+.nesteddiv p {
+    background-color: navy;
+    color: pink;
+}
+
+/* 7. Select the background color of only the first P inside outer div as tomato */
+div > p:first-child {
+    background-color: tomato;
+}
+
+/* 8. Style the background color of all P's inside span as pink and color as darkblue */
+span p {
+    background-color: pink;
+    color: darkblue;
+}
+
+/* 9. Style the background color of all P's inside nested div as lightgreen and color as maroon */
+.nesteddiv p {
+    background-color: lightgreen;
+    color: maroon;
+}
+
+/* 10. Style the background color of all P's directly inside nested div as lightyellow and color as purple */
+.nesteddiv > p {
+    background-color: lightyellow;
+    color: purple;
+}
+
+/* 11. Style the background color of all span elements as lightgray */
+span {
+    background-color: lightgray;
+}
+    </style>
+</head>
+<body>
+    <h1>h1 HEADER header</h1>
+    <p id="firstp">p outside div</p>
+    <div>
+        <p>p is being directly inside div</p>
+        <span>
+            <p>p inside span inside div</p>
+        </span>
+        <span>
+            <p>p inside span inside div</p>
+        </span>
+        <p>p directly inside div</p>
+        <div class="nesteddiv">
+            <p>inside nested div</p>
+            <span>
+                <p>inside span innside nested div</p>
+            </span>
+            <span>
+                <p>inside span innside nested div</p>
+            </span>
+            <p>p inside nested div</p>
+        </div>
+        <p>p directly inside div</p>
+    </div>
+    <p>p outside div</p>
+    <input type="text">
+</body>
+</html>
